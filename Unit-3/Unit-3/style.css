@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* CSS Box Model: margin, border, padding */
+.student-card {
+    background-color: #ffffff;
+    width: 340px;
+    border: 2px solid #1e3a8a;
+    border-radius: 12px;
+    margin: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.student-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(30, 58, 138, 0.25);
+}
+
+.student-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #3b82f6;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.student-name {
+    color: #1e3a8a;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.erp-id {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.details {
+    text-align: left;
+    border-top: 1px solid #cbd5e1;
+    padding-top: 15px;
+    color: #334155;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Media Query for Responsiveness */
+@media (max-width: 480px) {
+    .student-card {
+        width: 100%;
+        margin: 10px 0;
+        padding: 15px;
+    }
+
+    .student-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .student-name {
+        font-size: 20px;
+    }
+}
