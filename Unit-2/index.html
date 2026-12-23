@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Tech Fest 2026 - Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Rungta TechFest 2026</h1>
+        <p class="description">
+            Join the annual technical extravaganza at Rungta International Skills University, Bhilai! 
+            Showcase your coding, web design, and innovation skills. Register below to secure your spot.
+        </p>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">Participant Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="example@rungta.ac.in" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Event Category *</label>
+                <select id="category" name="category" required>
+                    <option value="">-- Select an Event --</option>
+                    <option value="hackathon">24-Hour Hackathon</option>
+                    <option value="web-design">Web Design Challenge</option>
+                    <option value="coding">Competitive Coding</option>
+                    <option value="quiz">Tech Quiz</option>
+                </select>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the event terms and conditions *</label>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn submit-btn">Submit</button>
+                <button type="reset" class="btn reset-btn">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+
